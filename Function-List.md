@@ -45,3 +45,65 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
     Returns true if `path` is a directory, and false otherwise. The path is relative to `other` in the game root directory.
 
+## Chrono
+
+* **Delay**
+
+    Usage: `Delay(milliseconds);`
+
+    Causes the engine to sleep for `milliseconds`. This cedes CPU time from TurboSphere, allowing a game to use less than 100% of available CPU if it is not necessary. This may provide a hint to the JS engine to do garbage collection.
+
+* **GetTime**
+
+    Usage: `GetTime();`
+
+    Returns the number of milliseconds (as an whole number) since some arbitrary point in time. This is intended to be a simpler alternative to GetSeconds().
+
+* **GetSeconds**
+
+    Usage: `GetSeconds();`
+
+    Returns the number of seconds (as a floating point number) since some arbitrary point in time. This function is guaranteed to have at least microsecond accuracy, and is useful for more fine-grained timing than GetTime().
+
+## Sapphire
+
+* **FlipScreen**
+
+    Usage: `FlipScreen();`
+
+    Calling this function signals that an entire frame has been specified. Ordinarily, you will perform some drawing operations using one or more Group objects and call FlipScreen() at the end of one frame's worth of drawing.
+
+* **SurfaceFromArrayBuffer**
+
+    Usage: `SurfaceFromArrayBuffer(width, height, buffer);`
+
+    Returns a Surface that uses `buffer` as its pixel data. Buffer must be at least `width` times `height` times 4 bytes long. The data is interpreted as big-endian (0xRRGGBBAA) RGBA data.
+
+    Modifications to `buffer` after this call do not change the data of the constructed Surface.
+
+* **ImageFromArrayBuffer**
+
+    Usage: `ImageFromArrayBuffer(width, height, buffer);`
+
+    Returns an Image that uses `buffer` as its pixel data. Buffer must be at least `width` times `height` times 4 bytes long. The data is interpreted as big-endian (0xRRGGBBAA) RGBA data.
+
+    Modifications to `buffer` after this call do not change the data of the constructed Image.
+
+* **GetDefaultShaderProgram**
+
+    Usage: `GetDefaultShaderProgram();`
+
+    Returns the default ShaderProgram. This is currently the only method for obtaining a ShaderProgram, which is required for creating a Group object.
+
+* **GetScreenWidth**
+
+    Usage: `GetScreenWidth();`
+
+    Returns the width of the screen/window.
+
+* **GetScreenHeight**
+
+    Usage: `GetScreenHeight();`
+
+    Returns the height of the screen/window.
+
