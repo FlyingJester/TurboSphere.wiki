@@ -13,7 +13,7 @@ The second goal includes both the core TurboSphere plugins and anyone who wants 
 
 A partial list. If you want to help with documentation, these are good things to create or work on.
 
-* List of all functions by plugin
+* (List of all functions by plugin)[Function List]
 * Sphere 1.5 compatibility matrix
 * Map Engine page
 * Turbo runtime page
