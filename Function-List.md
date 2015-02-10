@@ -336,3 +336,218 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
     - MOUSE_WHEEL_LEFT
     - MOUSE_WHEEL_RIGHT
 
+# Types
+
+## ScriptFS
+
+* **RawFile**
+
+    Synopsis: An object used to read or write to a file.
+
+    Constructor: `RawFile(path [, writeable]);`
+
+    Opens a RawFile from `path` relative to `other` in the game root directory.. If `writeable` is false or not specified, the file is read-only.
+
+    Methods:
+
+    - `read(length);`
+
+        Returns a Uint8Array representing the contents of the file from the current position for `length` bytes.
+
+    - `write(buffer, length);`
+
+        Writes `length` bytes from `buffer` to the file at the current position. This is not possible for read-only files.
+
+    - `getSize();`
+
+        Returns the total length of the file in bytes. 
+
+        This method is deprecated. Use the 'size' member instead.
+
+    - `getPosition();`
+
+        Returns the current position in the file in bytes. It is possible to read() the size of the file minus this value.
+
+        This method is deprecated. Use the 'position' member instead.
+
+    - `setPosition(offset);`
+
+        Sets the current position to `offset` bytes after the beginning of the file. It is an error to set the position past the end of the file.
+
+        This method is deprecated. Use the 'position' member instead.
+
+    Members:
+
+    - `size`
+
+        A read-only value representing the length of the file in bytes.
+
+    - `position`
+
+        A read-write value representing the current position in the file. It is an error to set this past the end of the file. This value will always be positive.
+
+## Sapphire
+
+* **Image**
+
+    Synopsis: An object representing an image that can be used to texture a Shape. In order to actually use an Image, you must use it as a texture for a Shape object.
+
+    Constructor: `Image(path);`
+
+    Opens an Image from `path`, relative to `images` in the game root directory.
+
+    Constructor: `Image(surface);`
+
+    Creates an Image that has the same data as `surface`. Later changes to `surface` do not affect the constructed image.
+
+    Constructor: `Image(width, height, color);`
+
+    Creates an Image of `width` and `height` filled with `color`.
+
+    Methods:
+
+    - `createSurface();`
+
+        Constructs a Surface using this image as its initial data.
+
+    Fields:
+
+    - `width`
+
+        A read-only value representing the width of the Image.
+
+    - `height`
+
+        A read-only value representing the height of the Image.
+
+* **Surface**
+
+    Synopsis: An object representing an image. While an Image is primarily used for texturing, a Surface is used for modifying the image before use.
+
+    Constructor: `Surface(path);`
+
+    Opens an Image from `path`, relative to `images` in the game root directory.
+
+    Constructor: `Surface(width, height, color);`
+
+    Creates an Surface of `width` and `height` filled with `color`.
+
+    Methods:
+
+    - `save(path);`
+
+        Saves the surface to the file `path` relative to `images` in the game directory.
+
+        TurboSphere currently supports saving BMP, PNG, TGA, and JPG files.
+
+    - `setPixel(x, y, color);`
+
+        Sets the pixel at `x`, `y` to `color`.
+
+    - `blitSurface(surface, x, y);`
+
+        Blits `surface` onto this Surface at `x`, `y`.
+
+    Fields:
+
+    - `width`
+
+        A read-only value representing the width of the Surface.
+
+    - `height`
+
+        A read-only value representing the height of the Surface.
+
+* **Color**
+
+    Synopsis: An object representing color. Data is stored as red, green, blue, and alpha channels with values from 0 to 127. All Colors have alpha, and all Colors are in this format.
+
+    Constructor: `Color(red, green, blue [, alpha]);`
+
+    Constructs a Color with `red`, `green`, `blue`, and `alpha`. If `alpha` is unspecified, it is set to 255.
+
+    Fields:
+
+    - `red`
+
+        A read-write value representing the red channel.
+
+    - `green`
+
+        A read-write value representing the green channel.
+
+    - `blue`
+
+        A read-write value representing the blue channel.
+
+    - `alpha`
+
+        A read-write value representing the alpha channel.
+
+* **Shape**
+
+    Synopsis: An object with a set of vertices in XY space, optionally with UV and Color attributes, and a textute to apply to this shape. To actually view an Image or Surface, it must be used to texture a Shape, which itself must be added to a Group.
+
+    Constructor: `Shape(vertices, image);`
+
+    Constructs a Shape that has `vertices` and is textured by `image`. `vertices` must be an array of objects. Each element of `vertices` must have a number `x` and `y` property, representing the position of the vertex relative to the Shape's origin. Vertices may optionally have a `color` property representing an additive color mask, and numeric `u` and `v` properties representing UV coordinates for the vertex relative to `image`.
+
+    In the simplest case, each vertex needs only a numeric `x` and `y` property, in which case no color mask and no special UV mapping will be applied. 
+
+    A Shape can belong to a single Group, multiple Groups at once, or no Groups at all.
+
+    Fields:
+
+    - `image`
+
+        A read-write property representing the Image to use to texture this Shape. This can be changed at any time.
+
+* **Group**
+
+    Synopsis: An object containing a set of Shapes, a ShaderProgram to draw the Shapes, and several parametric modifications to the Shapes. To be draw, a Shape must be a part of a Group that is drawn in between FlipScreen() calls.
+
+    Groups are the only way to draw to the screen. A Group can be used to construct any primitive shape, and any texture. The Vertex/Shape+Image/Group+ShaderProgram is the only graphical API in TurboSphere, and replaces the all other drawing functions from older versions of TurboSphere and Sphere. Don't Panic.
+
+    Constructor: `Group(shapes, shader_program);`
+
+    Creates a Group object with `shapes` and `shader_program`. `shapes` must be an Array of Shape objects.
+
+    Methods:
+
+    - `draw();`
+
+        Adds this Group to the current scene. The next call to FlipScreen will draw this shape.
+
+    Fields:
+
+    - `x`
+
+        The X-offset at which to draw this Group. This number is added to the X-properties of all corresponding Shape objects vertices when drawn with this Group. Translation is applied before rotation.
+
+    - `y`
+
+        The Y-offset at which to draw this Group. This number is added to the Y-properties of all corresponding Shape objects vertices when drawn with this Group. Translation is applied before rotation.
+
+    - `rotX`
+
+        The X-offset at which `angle` is applied.
+
+    - `rotY`
+
+        The Y-offset at which `angle` is applied.
+
+    - `angle`
+
+        An angle in radians to rotate the Group by. Rotation is applied after translation.
+
+    - `shader_program`
+
+        The ShaderProgram to draw this Group using.
+
+    - `shapes`
+
+        A read-write Array of Shapes that this group contains.
+
+* **ShaderProgram**
+
+TODO: GetDefaulShaderProgram()
