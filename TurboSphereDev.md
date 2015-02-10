@@ -12,7 +12,7 @@ The second goal includes both the core TurboSphere plugins and anyone who wants 
 # Getting Started
 
 * [List of all functions by plugin](Function List)
-* [Galileo Tutorial]
+* [Galileo Tutorial](Using Galileo)
 
 # Pages Needed
 
