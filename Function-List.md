@@ -1,6 +1,8 @@
 This page lists script-side functions, objects, and types exposed by the core TurboSphere plugins and the engine proper.
 Ideally, when you add or modify the script-side usage of a function, object, or type, you should update this page.
 
+This page is called the Function List, even though it also contains objects and types. It's because of how SphereDev terms things, which is because Sphere of yore was more procedurally oriented. Don't worry about it.
+
 Do not put planned features here. It should reflect what TurboSphere is in the git repo.
 
 # Functions
