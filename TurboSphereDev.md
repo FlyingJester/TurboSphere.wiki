@@ -9,11 +9,15 @@ The first goal is shared with the wiki at [SphereDev](https://spheredev.org), ho
 
 The second goal includes both the core TurboSphere plugins and anyone who wants to make their own plugins.
 
-# Pages Needed
-
-A partial list. If you want to help with documentation, these are good things to create or work on.
+# Getting Started
 
 * [List of all functions by plugin](Function List)
-* Sphere 1.5 compatibility matrix
-* Map Engine page
-* Turbo runtime page
+* [Galileo Tutorial]
+
+# Pages Needed
+
+A partial list, also including pages that could just use some love. If you want to help with documentation, these are good things to create or work on.
+
+* [Sphere 1.5 compatibility matrix](Sphere Compatibility)
+* [Map Engine page](Map Engine)
+* [Turbo runtime page](Turbo Runtime)
