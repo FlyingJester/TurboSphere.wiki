@@ -346,9 +346,11 @@ Synopsis: An object used to read or write to a file.
 
 ___
 
-Constructor: `RawFile(path [, writeable]);`
+#### Constructor
 
-Opens a RawFile from `path` relative to `other` in the game root directory.. If `writeable` is false or not specified, the file is read-only.
+- `RawFile(path [, writeable]);`
+
+    Opens a RawFile from `path` relative to `other` in the game root directory.. If `writeable` is false or not specified, the file is read-only.
 
 ___
 
@@ -400,17 +402,19 @@ ___
 
 ___
 
-Constructor: `Image(path);`
+#### Constructor
 
-Opens an Image from `path`, relative to `images` in the game root directory.
+- `Image(path);`
 
-Constructor: `Image(surface);`
+    Opens an Image from `path`, relative to `images` in the game root directory.
 
-Creates an Image that has the same data as `surface`. Later changes to `surface` do not affect the constructed image.
+- `Image(surface);`
 
-Constructor: `Image(width, height, color);`
+    Creates an Image that has the same data as `surface`. Later changes to `surface` do not affect the constructed image.
 
-Creates an Image of `width` and `height` filled with `color`.
+- `Image(width, height, color);`
+
+    Creates an Image of `width` and `height` filled with `color`.
 
 ___
 
@@ -438,13 +442,15 @@ Synopsis: An object representing an image. While an Image is primarily used for 
 
 ___
 
-Constructor: `Surface(path);`
+#### Constructor
 
-Opens an Image from `path`, relative to `images` in the game root directory.
+- `Surface(path);`
 
-Constructor: `Surface(width, height, color);`
+    Opens an Image from `path`, relative to `images` in the game root directory.
 
-Creates an Surface of `width` and `height` filled with `color`.
+- `Surface(width, height, color);`
+
+    Creates an Surface of `width` and `height` filled with `color`.
 
 ___
 
@@ -527,7 +533,9 @@ Synopsis: An object representing color. Data is stored as red, green, blue, and 
 
 ___
 
-    Constructor: `Color(red, green, blue [, alpha]);`
+#### Constructor
+
+- `Color(red, green, blue [, alpha]);`
 
     Constructs a Color with `red`, `green`, `blue`, and `alpha`. If `alpha` is unspecified, it is set to 255.
 
@@ -559,11 +567,13 @@ A Shape can belong to a single Group, multiple Groups at once, or no Groups at a
 
 ___
 
-Constructor: `Shape(vertices, image);`
+#### Constructor
 
-Constructs a Shape that has `vertices` and is textured by `image`. `vertices` must be an array of objects. Each element of `vertices` must have a number `x` and `y` property, representing the position of the vertex relative to the Shape's origin. Vertices may optionally have a `color` property representing an additive color mask, and numeric `u` and `v` properties representing UV coordinates for the vertex relative to `image`.
+- `Shape(vertices, image);`
 
-In the simplest case, each vertex needs only a numeric `x` and `y` property, in which case no color mask and no special UV mapping will be applied. 
+    Constructs a Shape that has `vertices` and is textured by `image`. `vertices` must be an array of objects. Each element of `vertices` must have a number `x` and `y` property, representing the position of the vertex relative to the Shape's origin. Vertices may optionally have a `color` property representing an additive color mask, and numeric `u` and `v` properties representing UV coordinates for the vertex relative to `image`.
+
+    In the simplest case, each vertex needs only a numeric `x` and `y` property, in which case no color mask and no special UV mapping will be applied. 
 
 ___
 
@@ -581,9 +591,11 @@ Groups are the only way to draw to the screen. A Group can be used to construct 
 
 ___
 
-Constructor: `Group(shapes, shader_program);`
+#### Constructor
 
-Creates a Group object with `shapes` and `shader_program`. `shapes` must be an Array of Shape objects.
+- `Group(shapes, shader_program);`
+
+    Creates a Group object with `shapes` and `shader_program`. `shapes` must be an Array of Shape objects.
 
 ___
 
