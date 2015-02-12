@@ -358,39 +358,39 @@ Methods:
 
     Returns a Uint8Array representing the contents of the file from the current position for `length` bytes.
 
-    - `write(buffer, length);`
+- `write(buffer, length);`
 
         Writes `length` bytes from `buffer` to the file at the current position. This is not possible for read-only files.
 
-    - `getSize();`
+- `getSize();`
 
-        Returns the total length of the file in bytes. 
+    Returns the total length of the file in bytes. 
 
-        This method is deprecated. Use the 'size' member instead.
+    This method is deprecated. Use the 'size' member instead.
 
-    - `getPosition();`
+- `getPosition();`
 
-        Returns the current position in the file in bytes. It is possible to read() the size of the file minus this value.
+    Returns the current position in the file in bytes. It is possible to read() the size of the file minus this value.
 
-        This method is deprecated. Use the 'position' member instead.
+    This method is deprecated. Use the 'position' member instead.
 
-    - `setPosition(offset);`
+- `setPosition(offset);`
 
-        Sets the current position to `offset` bytes after the beginning of the file. It is an error to set the position past the end of the file.
+    Sets the current position to `offset` bytes after the beginning of the file. It is an error to set the position past the end of the file.
 
-        This method is deprecated. Use the 'position' member instead.
+    This method is deprecated. Use the 'position' member instead.
 
 ___
 
-    Members:
+Members:
 
-    - `size`
+- `size`
 
-        A read-only value representing the length of the file in bytes.
+    A read-only value representing the length of the file in bytes.
 
-    - `position`
+- `position`
 
-        A read-write value representing the current position in the file. It is an error to set this past the end of the file. This value will always be positive.
+    A read-write value representing the current position in the file. It is an error to set this past the end of the file. This value will always be positive.
 
 ## Sapphire
 
