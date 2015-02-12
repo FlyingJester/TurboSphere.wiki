@@ -346,17 +346,17 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
 ___
 
-    Constructor: `RawFile(path [, writeable]);`
+Constructor: `RawFile(path [, writeable]);`
 
-    Opens a RawFile from `path` relative to `other` in the game root directory.. If `writeable` is false or not specified, the file is read-only.
+Opens a RawFile from `path` relative to `other` in the game root directory.. If `writeable` is false or not specified, the file is read-only.
 
 ___
 
-    Methods:
+Methods:
 
-    - `read(length);`
+- `read(length);`
 
-        Returns a Uint8Array representing the contents of the file from the current position for `length` bytes.
+    Returns a Uint8Array representing the contents of the file from the current position for `length` bytes.
 
     - `write(buffer, length);`
 
