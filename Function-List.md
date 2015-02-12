@@ -424,6 +424,10 @@ ___
 
     Constructs a Surface using this image as its initial data.
 
+- `update(surface_object);`
+
+    Updates the Image's pixel data to reflect `surface_object`. Will resize the Image to match the dimensions of the Image.
+
 ___
 
 #### Fields
