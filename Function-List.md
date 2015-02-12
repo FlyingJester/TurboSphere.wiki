@@ -360,7 +360,7 @@ Methods:
 
 - `write(buffer, length);`
 
-        Writes `length` bytes from `buffer` to the file at the current position. This is not possible for read-only files.
+    Writes `length` bytes from `buffer` to the file at the current position. This is not possible for read-only files.
 
 - `getSize();`
 
@@ -400,130 +400,130 @@ Members:
 
 ___
 
-    Constructor: `Image(path);`
+Constructor: `Image(path);`
 
-    Opens an Image from `path`, relative to `images` in the game root directory.
+Opens an Image from `path`, relative to `images` in the game root directory.
 
-    Constructor: `Image(surface);`
+Constructor: `Image(surface);`
 
-    Creates an Image that has the same data as `surface`. Later changes to `surface` do not affect the constructed image.
+Creates an Image that has the same data as `surface`. Later changes to `surface` do not affect the constructed image.
 
-    Constructor: `Image(width, height, color);`
+Constructor: `Image(width, height, color);`
 
-    Creates an Image of `width` and `height` filled with `color`.
-
-___
-
-    Methods:
-
-    - `createSurface();`
-
-        Constructs a Surface using this image as its initial data.
+Creates an Image of `width` and `height` filled with `color`.
 
 ___
 
-    Fields:
+Methods:
 
-    - `width`
+- `createSurface();`
 
-        A read-only value representing the width of the Image.
+    Constructs a Surface using this image as its initial data.
 
-    - `height`
+___
 
-        A read-only value representing the height of the Image.
+Fields:
+
+- `width`
+
+    A read-only value representing the width of the Image.
+
+- `height`
+
+    A read-only value representing the height of the Image.
 
 * **Surface**
 
-    Synopsis: An object representing an image. While an Image is primarily used for texturing, a Surface is used for modifying the image before use.
+Synopsis: An object representing an image. While an Image is primarily used for texturing, a Surface is used for modifying the image before use.
 
 ___
 
-    Constructor: `Surface(path);`
+Constructor: `Surface(path);`
 
-    Opens an Image from `path`, relative to `images` in the game root directory.
+Opens an Image from `path`, relative to `images` in the game root directory.
 
-    Constructor: `Surface(width, height, color);`
+Constructor: `Surface(width, height, color);`
 
-    Creates an Surface of `width` and `height` filled with `color`.
-
-___
-
-    Methods:
-
-    - `save(path);`
-
-        Saves the surface to the file `path` relative to `images` in the game directory.
-
-        TurboSphere currently supports saving BMP, PNG, TGA, and JPG files.
-
-    - `setPixel(x, y, color);`
-
-        Sets the pixel at `x`, `y` to `color`.
-
-    - `blitSurface(surface, x, y);`
-
-        Blits `surface` onto this Surface at `x`, `y`.
-
-    - `line(x1, y1, x2, y2, color);`
-
-        Draws a line from `x1`, `y1` to `x2`, `y2` with `color`.
-
-    - `gradientLine(x1, y1, x2, y2, color1, color2);`
-
-        Draws a line from `x1`, `y1` to `x2`, `y2` fading from `color1` to `color2`.
-
-    - `triangle(x1, y1, x2, y2, x3, y3, color);`
-
-        Draws a triangle with points at `x1`, `y1`, `x2`, `y2`, and `x3`, `y3` with `color`.
-
-    - `gradientTriangle(x1, y1, x2, y2, x3, y3, color1, color2, color3);`
-
-        Draws a triangle with points at `x1`, `y1`, `x2`, `y2`, and `x3`, `y3` fading between `color1`, `color2`, and `color3`.
-
-    - `outlinedTriangle(x1, y1, x2, y2, x3, y3, color);`
-
-        Draws a the outline of a triangle with points at `x1`, `y1`, `x2`, `y2`, and `x3`, `y3` using `color`.
-
-    - `rectangle(x, y, w, h, color);`
-
-        Draws a rectangle at `x`, `y`, with a width of `w` and height of `h` using `color`.
-
-    - `gradientRectangle(x, y, w, h, color1, color2, color3, color4);`
-
-        Draws a rectangle at `x`, `y`, with a width of `w` and height of `h` using fading between `color1`, `color2`, `color3`, `color4`.
-
-    - `outlinedRectangle(x, y, w, h, color [, thickness]);`
-
-        Draws a the outline of a rectangle at `x`, `y`, with a width of `w` and height of `h` using `color`.
-
-    - `circle(x, y, r, color);`
-    - `filledCircle(x, y, r, color);`
-
-        Draws a circle with a center a `x`, `y`, of radius `r` using `color`.
-
-    - `gradientCircle(x, y, r, color1, color2);`
-
-        Draws a circle with a center a `x`, `y`, of radius `r` fading between `color1` and `color2`.
-
-    - `outlinedCircle(x, y, r, color);`
-
-        Draws the outline of a circle with a center a `x`, `y`, of radius `r` using `color`.
+Creates an Surface of `width` and `height` filled with `color`.
 
 ___
 
-    Fields:
+Methods:
 
-    - `width`
+- `save(path);`
 
-        A read-only value representing the width of the Surface.
+    Saves the surface to the file `path` relative to `images` in the game directory.
 
-    - `height`
+    TurboSphere currently supports saving BMP, PNG, TGA, and JPG files.
 
-        A read-only value representing the height of the Surface.
+- `setPixel(x, y, color);`
+
+    Sets the pixel at `x`, `y` to `color`.
+
+- `blitSurface(surface, x, y);`
+
+    Blits `surface` onto this Surface at `x`, `y`.
+
+- `line(x1, y1, x2, y2, color);`
+
+    Draws a line from `x1`, `y1` to `x2`, `y2` with `color`.
+
+- `gradientLine(x1, y1, x2, y2, color1, color2);`
+
+    Draws a line from `x1`, `y1` to `x2`, `y2` fading from `color1` to `color2`.
+
+- `triangle(x1, y1, x2, y2, x3, y3, color);`
+
+    Draws a triangle with points at `x1`, `y1`, `x2`, `y2`, and `x3`, `y3` with `color`.
+
+- `gradientTriangle(x1, y1, x2, y2, x3, y3, color1, color2, color3);`
+
+    Draws a triangle with points at `x1`, `y1`, `x2`, `y2`, and `x3`, `y3` fading between `color1`, `color2`, and `color3`.
+
+- `outlinedTriangle(x1, y1, x2, y2, x3, y3, color);`
+
+    Draws a the outline of a triangle with points at `x1`, `y1`, `x2`, `y2`, and `x3`, `y3` using `color`.
+
+- `rectangle(x, y, w, h, color);`
+
+    Draws a rectangle at `x`, `y`, with a width of `w` and height of `h` using `color`.
+
+- `gradientRectangle(x, y, w, h, color1, color2, color3, color4);`
+
+    Draws a rectangle at `x`, `y`, with a width of `w` and height of `h` using fading between `color1`, `color2`, `color3`, `color4`.
+
+- `outlinedRectangle(x, y, w, h, color [, thickness]);`
+
+    Draws a the outline of a rectangle at `x`, `y`, with a width of `w` and height of `h` using `color`.
+
+- `circle(x, y, r, color);`
+- `filledCircle(x, y, r, color);`
+
+    Draws a circle with a center a `x`, `y`, of radius `r` using `color`.
+
+- `gradientCircle(x, y, r, color1, color2);`
+
+    Draws a circle with a center a `x`, `y`, of radius `r` fading between `color1` and `color2`.
+
+- `outlinedCircle(x, y, r, color);`
+
+    Draws the outline of a circle with a center a `x`, `y`, of radius `r` using `color`.
+
+___
+
+Fields:
+
+- `width`
+
+    A read-only value representing the width of the Surface.
+
+- `height`
+
+    A read-only value representing the height of the Surface.
 
 * **Color**
 
-    Synopsis: An object representing color. Data is stored as red, green, blue, and alpha channels with values from 0 to 127. All Colors have alpha, and all Colors are in this format.
+Synopsis: An object representing color. Data is stored as red, green, blue, and alpha channels with values from 0 to 127. All Colors have alpha, and all Colors are in this format.
 
 ___
 
