@@ -464,6 +464,51 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
         Blits `surface` onto this Surface at `x`, `y`.
 
+    - `line(x1, y1, x2, y2, color);`
+
+        Draws a line from `x1`, `y1` to `x2`, `y2` with `color`.
+
+    - `gradientLine(x1, y1, x2, y2, color1, color2);`
+
+        Draws a line from `x1`, `y1` to `x2`, `y2` fading from `color1` to `color2`.
+
+    - `triangle(x1, y1, x2, y2, x3, y3, color);`
+
+        Draws a triangle with points at `x1`, `y1`, `x2`, `y2`, and `x3`, `y3` with `color`.
+
+    - `gradientTriangle(x1, y1, x2, y2, x3, y3, color1, color2, color3);`
+
+        Draws a triangle with points at `x1`, `y1`, `x2`, `y2`, and `x3`, `y3` fading between `color1`, `color2`, and `color3`.
+
+    - `outlinedTriangle(x1, y1, x2, y2, x3, y3, color);`
+
+        Draws a the outline of a triangle with points at `x1`, `y1`, `x2`, `y2`, and `x3`, `y3` using `color`.
+
+    - `rectangle(x, y, w, h, color);`
+
+        Draws a rectangle at `x`, `y`, with a width of `w` and height of `h` using `color`.
+
+    - `gradientRectangle(x, y, w, h, color1, color2, color3, color4);`
+
+        Draws a rectangle at `x`, `y`, with a width of `w` and height of `h` using fading between `color1`, `color2`, `color3`, `color4`.
+
+    - `outlinedRectangle(x, y, w, h, color [, thickness]);`
+
+        Draws a the outline of a rectangle at `x`, `y`, with a width of `w` and height of `h` using `color`.
+
+    - `circle(x, y, r, color);`
+    - `filledCircle(x, y, r, color);`
+
+        Draws a circle with a center a `x`, `y`, of radius `r` using `color`.
+
+    - `gradientCircle(x, y, r, color1, color2);`
+
+        Draws a circle with a center a `x`, `y`, of radius `r` fading between `color1` and `color2`.
+
+    - `outlinedCircle(x, y, r, color);`
+
+        Draws the outline of a circle with a center a `x`, `y`, of radius `r` using `color`.
+
 ***
 
     Fields:
