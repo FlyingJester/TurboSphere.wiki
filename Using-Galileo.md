@@ -2,15 +2,19 @@ This page provides a tutorial for using the Galileo API as implemented in TurboS
 
 # Introduction to Galileo
 
-Sphere 1.5 provided a large API of functions to draw primitive shapes, such as Point(x, y, color), Line(x1, y1, x2, y2, color), FilledCircle(x, y, r, color), etc., as well as an API for drawing Images.
+Sphere 1.5 provided a large API of functions to draw primitive shapes, such as `Point(x, y, color)`, `Line(x1, y1, x2, y2, color)`, `FilledCircle(x, y, r, color)`, etc., as well as an API for drawing Images.
 
 This allowed the developer to quickly set up a scene using these simple functions, but it also provided a very large API.
 
-As part of the Sphere 2.0 specification, these primitive functions and Image drawing methods were no longer included in the Sphere API. Instead, a scenegraph-style API is defined that defines operations in terms of textures (Images), Shapes, Groups, and Shaders.
+As part of the Sphere 2.0 specification, these primitive functions and Image drawing methods were no longer included in the Sphere API. Instead, a scenegraph-style API is defined that defines operations in terms of textures (Images), Shapes, Groups, and Shaders. Images no longer have `blit()` or associated methods, and the primitive functions have been removed.
+
+An extension string for Pegasus is planned for when a Sphere 2.0 engine exposes a Sphere 1.x-compatible drawing API.
 
 A key difference in how Galileo works compared to Sphere 1.x is how it treats a drawing operation. In Galileo, anything drawn to the screen is an object, which has a lifetime and state. In Sphere 1.x, drawing to the screen is a purely procedural operation. There is no persistence of state, and no persistence of any operation.
 
 The Galileo API was directly influenced by OpenGL 4, although an implementation was created in terms of the Sphere 1.x API.
+
+A Sphere 1.x-like drawing API, though incomplete, is implemented in the [[Turbo Runtime]].
 
 # Key Objects
 
