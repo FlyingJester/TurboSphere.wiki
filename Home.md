@@ -18,6 +18,6 @@ The second goal includes both the core TurboSphere plugins and anyone who wants 
 
 A partial list, also including pages that could just use some love. If you want to help with documentation, these are good things to create or work on.
 
-* [Sphere 1.5 compatibility matrix](Sphere Compatibility)
-* [Map Engine page](Map Engine)
-* [Turbo runtime page](Turbo Runtime)
+* [[Sphere 1.x Compatibility]]
+* [[Map Engine]]
+* [[Turbo Runtime]]
