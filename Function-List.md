@@ -344,13 +344,13 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
     Synopsis: An object used to read or write to a file.
 
-***
+___
 
     Constructor: `RawFile(path [, writeable]);`
 
     Opens a RawFile from `path` relative to `other` in the game root directory.. If `writeable` is false or not specified, the file is read-only.
 
-***
+___
 
     Methods:
 
@@ -380,7 +380,7 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
         This method is deprecated. Use the 'position' member instead.
 
-***
+___
 
     Members:
 
@@ -398,7 +398,7 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
     Synopsis: An object representing an image that can be used to texture a Shape. In order to actually use an Image, you must use it as a texture for a Shape object.
 
-***
+___
 
     Constructor: `Image(path);`
 
@@ -412,7 +412,7 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
     Creates an Image of `width` and `height` filled with `color`.
 
-***
+___
 
     Methods:
 
@@ -420,7 +420,7 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
         Constructs a Surface using this image as its initial data.
 
-***
+___
 
     Fields:
 
@@ -436,7 +436,7 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
     Synopsis: An object representing an image. While an Image is primarily used for texturing, a Surface is used for modifying the image before use.
 
-***
+___
 
     Constructor: `Surface(path);`
 
@@ -446,7 +446,7 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
     Creates an Surface of `width` and `height` filled with `color`.
 
-***
+___
 
     Methods:
 
@@ -509,7 +509,7 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
         Draws the outline of a circle with a center a `x`, `y`, of radius `r` using `color`.
 
-***
+___
 
     Fields:
 
@@ -525,13 +525,13 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
     Synopsis: An object representing color. Data is stored as red, green, blue, and alpha channels with values from 0 to 127. All Colors have alpha, and all Colors are in this format.
 
-***
+___
 
     Constructor: `Color(red, green, blue [, alpha]);`
 
     Constructs a Color with `red`, `green`, `blue`, and `alpha`. If `alpha` is unspecified, it is set to 255.
 
-***
+___
 
     Fields:
 
@@ -557,7 +557,7 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
     A Shape can belong to a single Group, multiple Groups at once, or no Groups at all.
 
-***
+___
 
     Constructor: `Shape(vertices, image);`
 
@@ -565,7 +565,7 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
     In the simplest case, each vertex needs only a numeric `x` and `y` property, in which case no color mask and no special UV mapping will be applied. 
 
-***
+___
 
     Fields:
 
@@ -579,13 +579,13 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
     Groups are the only way to draw to the screen. A Group can be used to construct any primitive shape, and any texture. The Vertex/Shape+Image/Group+ShaderProgram is the only graphical API in TurboSphere, and replaces the all other drawing functions from older versions of TurboSphere and Sphere. Don't Panic.
 
-***
+___
 
     Constructor: `Group(shapes, shader_program);`
 
     Creates a Group object with `shapes` and `shader_program`. `shapes` must be an Array of Shape objects.
 
-***
+___
 
     Methods:
 
@@ -593,7 +593,7 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
         Adds this Group to the current scene. The next call to FlipScreen will draw this shape.
 
-***
+___
 
     Fields:
 
