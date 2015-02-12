@@ -342,7 +342,7 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
 ### RawFile
 
-Synopsis: An object used to read or write to a file.
+An object used to read or write to a file.
 
 ___
 
@@ -398,7 +398,7 @@ ___
 
 ### Image
 
-    Synopsis: An object representing an image that can be used to texture a Shape. In order to actually use an Image, you must use it as a texture for a Shape object.
+An object representing an image that can be used to texture a Shape. In order to actually use an Image, you must use it as a texture for a Shape object.
 
 ___
 
@@ -438,7 +438,7 @@ ___
 
 ### Surface
 
-Synopsis: An object representing an image. While an Image is primarily used for texturing, a Surface is used for modifying the image before use.
+An object representing an image. While an Image is primarily used for texturing, a Surface is used for modifying the image before use.
 
 ___
 
@@ -529,7 +529,7 @@ ___
 
 ### Color
 
-Synopsis: An object representing color. Data is stored as red, green, blue, and alpha channels with values from 0 to 127. All Colors have alpha, and all Colors are in this format.
+An object representing color. Data is stored as red, green, blue, and alpha channels with values from 0 to 127. All Colors have alpha, and all Colors are in this format.
 
 ___
 
@@ -561,7 +561,7 @@ ___
 
 ### Shape
 
-Synopsis: An object with a set of vertices in XY space, optionally with UV and Color attributes, and a textute to apply to this shape. To actually view an Image or Surface, it must be used to texture a Shape, which itself must be added to a Group.
+An object with a set of vertices in XY space, optionally with UV and Color attributes, and a textute to apply to this shape. To actually view an Image or Surface, it must be used to texture a Shape, which itself must be added to a Group.
 
 A Shape can belong to a single Group, multiple Groups at once, or no Groups at all.
 
@@ -585,7 +585,7 @@ ___
 
 ### Group
 
-Synopsis: An object containing a set of Shapes, a ShaderProgram to draw the Shapes, and several parametric modifications to the Shapes. To be draw, a Shape must be a part of a Group that is drawn in between FlipScreen() calls.
+An object containing a set of Shapes, a ShaderProgram to draw the Shapes, and several parametric modifications to the Shapes. To be draw, a Shape must be a part of a Group that is drawn in between FlipScreen() calls.
 
 Groups are the only way to draw to the screen. A Group can be used to construct any primitive shape, and any texture. The Vertex/Shape+Image/Group+ShaderProgram is the only graphical API in TurboSphere, and replaces the all other drawing functions from older versions of TurboSphere and Sphere. Don't Panic.
 
