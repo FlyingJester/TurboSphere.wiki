@@ -21,3 +21,6 @@ A partial list, also including pages that could just use some love. If you want 
 * [[Sphere 1.x Compatibility]]
 * [[Map Engine]]
 * [[Turbo Runtime]]
+* [[Using Galileo]]
+* [[Plugin API]]
+* [[Creating a Plugin]]
