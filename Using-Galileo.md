@@ -8,6 +8,10 @@ This allowed the developer to quickly set up a scene using these simple function
 
 As part of the Sphere 2.0 specification, these primitive functions and Image drawing methods were no longer included in the Sphere API. Instead, a scenegraph-style API is defined that defines operations in terms of textures (Images), Shapes, Groups, and Shaders.
 
+A key difference in how Galileo works compared to Sphere 1.x is how it treats a drawing operation. In Galileo, anything drawn to the screen is an object, which has a lifetime and state. In Sphere 1.x, drawing to the screen is a purely procedural operation. There is no persistence of state, and no persistence of any operation.
+
+The Galileo API was directly influenced by OpenGL 4, although an implementation was created in terms of the Sphere 1.x API.
+
 # Key Objects
 
 * Shape
