@@ -215,6 +215,20 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
     Note that it may be a good idea to allow calibration of joysticks, since it is not always possible to tell if a joystick axis can actually reach 1.0 or -1.0.
 
+## Network
+
+* **GetLocalName**
+
+    Usage: `GetLocalName();
+
+    Returns a string containing the local machine's name.
+
+* **GetLocalAddress**
+
+    Usage: `GetLocalAddress();
+
+    Returns a string containing the local machine's address.
+
 # Objects
 
 ## InputSDL2
@@ -644,3 +658,63 @@ ___
 ### ShaderProgram
 
 TODO: GetDefaulShaderProgram()
+
+
+## Network
+
+### Socket
+
+An object representing a network socket, which is a port and address of a machine. This can refer to a network destination, or an address on the local machine.
+
+___
+
+#### Constructor
+
+- `Socket(address, port);`
+
+    Creates a socket that connects to `address` on `port`. The `address` can be a hostname or an IPv4 address. On some systems IPv6 works, but it is not guaranteed.
+
+___
+
+#### Methods
+
+- `getPendingReadSize();`
+
+    Gets a size in bytes that can be read from the socket.
+
+- `isConnected();`
+
+    Checks if the socket is connected and valid to read or write to. 
+
+- `close();`
+
+    Closes the connection. It is safe to call this on a disconnected socket, in which case it has no effect.
+
+- `read(size);`
+
+    Returns an ArrayBuffer containing `size` bytes read from the socket. It is recommended to use `getPendingReadSize` to determine how many bytes to read.
+
+- `write(buffer);`
+
+    Writes `buffer` to the socket.
+
+
+### ListeningSocket
+
+An object representing a network socket that listens for incoming connections. A ListeningSocket is not used for reading or writing to a remote connection, but rather for accepting incoming connections.
+
+___
+
+#### Constructor
+
+- `ListeningSocket(port);`
+
+    Creates a ListeningSocket that accepts incoming connections on port number `port`.
+
+___
+
+#### Methods
+
+- `accept();`
+
+    If any incoming connections are pending, returns a Socket object. Otherwise returns null;
