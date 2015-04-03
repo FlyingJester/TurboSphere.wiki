@@ -203,13 +203,13 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
 * **IsJoystickButtonPressed**
 
-    Usage: `IsJoystickButtonPressed(joy_number, button_number);
+    Usage: `IsJoystickButtonPressed(joy_number, button_number);`
 
     Returns true if the button number `button_number` is pressed on joystick number `joy_number`, and false if it is not.
 
 * **GetJoystickAxis**
 
-    Usage: `GetJoystickAxis(joy_number, axis_number);
+    Usage: `GetJoystickAxis(joy_number, axis_number);`
 
     Returns a floating-point number between -1.0 and 1.0 representing the position of joystick axis number `axis_number` on joystick number `joy_number`.
 
@@ -219,13 +219,13 @@ Do not put planned features here. It should reflect what TurboSphere is in the g
 
 * **GetLocalName**
 
-    Usage: `GetLocalName();
+    Usage: `GetLocalName();`
 
     Returns a string containing the local machine's name.
 
 * **GetLocalAddress**
 
-    Usage: `GetLocalAddress();
+    Usage: `GetLocalAddress();`
 
     Returns a string containing the local machine's address.
 
