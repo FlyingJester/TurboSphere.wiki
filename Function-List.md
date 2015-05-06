@@ -647,6 +647,22 @@ ___
 
         An angle in radians to rotate the Group by. Rotation is applied after translation.
 
+- `clipX`
+
+    The X coordinate of the clipping rectangle. Coordinates are relative to the screen.
+
+- `clipY`
+
+    The Y coordinate of the clipping rectangle. Coordinates are relative to the screen.
+
+- `clipW`
+
+    The W coordinate of the clipping rectangle. Coordinates are relative to the screen.
+
+- `clipH`
+
+    The H coordinate of the clipping rectangle.
+
 - `shader_program`
 
         The ShaderProgram to draw this Group using.
@@ -670,7 +686,7 @@ ___
 
 #### Constructor
 
-- `Socket(address, port);`
+- `new Socket(address, port);`
 
     Creates a socket that connects to `address` on `port`. The `address` can be a hostname or an IPv4 address. On some systems IPv6 works, but it is not guaranteed.
 
@@ -707,7 +723,7 @@ ___
 
 #### Constructor
 
-- `ListeningSocket(port);`
+- `new ListeningSocket(port);`
 
     Creates a ListeningSocket that accepts incoming connections on port number `port`.
 
