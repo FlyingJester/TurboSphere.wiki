@@ -645,7 +645,7 @@ ___
 
 - `angle`
 
-        An angle in radians to rotate the Group by. Rotation is applied after translation.
+    An angle in radians to rotate the Group by. Rotation is applied after translation.
 
 - `clipX`
 
@@ -665,11 +665,11 @@ ___
 
 - `shader_program`
 
-        The ShaderProgram to draw this Group using.
+    The ShaderProgram to draw this Group using.
 
 - `shapes`
 
-        A read-write Array of Shapes that this group contains.
+    A read-write Array of Shapes that this group contains.
 
 ### ShaderProgram
 
