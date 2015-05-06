@@ -362,7 +362,7 @@ ___
 
 #### Constructor
 
-- `RawFile(path [, writeable]);`
+- `new RawFile(path [, writeable]);`
 
     Opens a RawFile from `path` relative to `other` in the game root directory.. If `writeable` is false or not specified, the file is read-only.
 
@@ -418,15 +418,15 @@ ___
 
 #### Constructor
 
-- `Image(path);`
+- `new Image(path);`
 
     Opens an Image from `path`, relative to `images` in the game root directory.
 
-- `Image(surface);`
+- `new Image(surface);`
 
     Creates an Image that has the same data as `surface`. Later changes to `surface` do not affect the constructed image.
 
-- `Image(width, height, color);`
+- `new Image(width, height, color);`
 
     Creates an Image of `width` and `height` filled with `color`.
 
@@ -462,11 +462,11 @@ ___
 
 #### Constructor
 
-- `Surface(path);`
+- `new Surface(path);`
 
     Opens an Image from `path`, relative to `images` in the game root directory.
 
-- `Surface(width, height, color);`
+- `new Surface(width, height, color);`
 
     Creates an Surface of `width` and `height` filled with `color`.
 
@@ -553,7 +553,7 @@ ___
 
 #### Constructor
 
-- `Color(red, green, blue [, alpha]);`
+- `new Color(red, green, blue [, alpha]);`
 
     Constructs a Color with `red`, `green`, `blue`, and `alpha`. If `alpha` is unspecified, it is set to 255.
 
@@ -587,7 +587,7 @@ ___
 
 #### Constructor
 
-- `Shape(vertices, image);`
+- `new Shape(vertices, image);`
 
     Constructs a Shape that has `vertices` and is textured by `image`. `vertices` must be an array of objects. Each element of `vertices` must have a number `x` and `y` property, representing the position of the vertex relative to the Shape's origin. Vertices may optionally have a `color` property representing an additive color mask, and numeric `u` and `v` properties representing UV coordinates for the vertex relative to `image`.
 
@@ -611,7 +611,7 @@ ___
 
 #### Constructor
 
-- `Group(shapes, shader_program);`
+- `new Group(shapes, shader_program);`
 
     Creates a Group object with `shapes` and `shader_program`. `shapes` must be an Array of Shape objects.
 
