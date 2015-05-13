@@ -733,4 +733,8 @@ ___
 
 - `accept();`
 
-    If any incoming connections are pending, returns a Socket object. Otherwise returns null;
+    If any incoming connections are pending, returns a Socket object. Otherwise returns null.
+
+- `close();`
+
+    Closes the ListeningSocket, dropping all pending connections.
